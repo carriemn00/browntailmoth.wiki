@@ -16,6 +16,7 @@ Additionally, we have
 
 Loading in the datasets as [X Y Point Data](https://sites.google.com/colby.edu/mgimond-arcgis-pro/intro-to-arcgis-pro?authuser=0#h.vse37yloopxh). GIS will convert the data into .shp files that we can use.  
 
+<img src="figs/bartlett_2021_point.png" width = 400x>
 
 # Project data into same coordinates for analysis
 ***
