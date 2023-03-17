@@ -4,8 +4,8 @@ Much thanks to Manny Gimond for providing guidance and [tutorials](https://sites
 
 We currently have 4 cleaned browntail datasets that we are working with. Begin by uploading the files onto the filer under `\Research\GIS\Departments\ENVS\Tom\Moths` All GIS work will be done under the `Moths` directory. 
 
-* Bartlett 2021 
-* Bartlett 2022
+* Bartlett 2021 **(Do we want to do anything with Dbh 1?)**
+* Bartlett 2022 **(Do we want to do anything with Dbh 1?)**
 * Citizen 2021
 * MSFS 2021
 
