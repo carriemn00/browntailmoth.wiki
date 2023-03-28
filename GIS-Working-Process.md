@@ -87,7 +87,7 @@ We use the following parameters in our calculations:
   -  Remember to set `Output Coordinates` to `NAD 1983` and set the `extent` and `mask` to `Waterville_boundary`!
 
 
-**Citizen 2021Euclidean Distance to Tree Raster **
+**Citizen 2021 Euclidean Distance to Tree Raster**
 
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/citizen_2021_dist2tree.png" width="500" height="500">
 
