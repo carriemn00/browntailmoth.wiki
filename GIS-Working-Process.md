@@ -135,3 +135,5 @@ We must reclassify the values generated in the Distance and Density rasters into
 **WIP Index Raster**: This raster is the sum of both the density and distance rasters showing the overall population of BTM affected trees. The parcel/ light pollution data has not yet been added in. 
 
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/2021_index.png" width="500" height="500">
+
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/model.PNG">
