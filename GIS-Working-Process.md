@@ -136,4 +136,6 @@ We must reclassify the values generated in the Distance and Density rasters into
 
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/2021_index.png" width="500" height="500">
 
+# Automate process using ArcGIS Model Builder
+
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/model.PNG">
