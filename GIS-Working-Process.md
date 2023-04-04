@@ -139,3 +139,5 @@ We must reclassify the values generated in the Distance and Density rasters into
 # Automate process using ArcGIS Model Builder
 
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/model.PNG">
+
+https://www.arcgis.com/apps/dashboards/8f2931a691374ac9853636e71cbb1f40 
