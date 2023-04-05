@@ -17,3 +17,5 @@ Overall, present multiple different scoring schemes and work with arbitrary scor
 We want to reclassify our scores to reflect conditions that are most susceptible to BTM infestation. Then our index will do a better job. 
 
 **If model is not running, look into removing `waterville_boundary` as a mask. (doesn't work for some reason???)**
+
+Discuss scoring and presentation prep with Thom
