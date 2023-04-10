@@ -5,4 +5,25 @@ Here is the finalized structure for our 2021 Browntail Index:
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/lightpolmodel.png">
 
 Notice that we feed in 6 variables into the model (`Citizen 2022` dataset is also listed but not used in the model since this is a 2021 index). 
-* 
+* `Landcover2004` - A raster categorizing areas of land over the state of Maine into different colored by area type. We are interested primarily in **Deciduous Forest** landcover areas. 
+* 'roads' - A shapefile containing all roads in the city of Waterville. 
+* `Waterville_parcels` - A shapefile categorizing all parcels of land in Waterville colored by parcel type. 
+* `msfs_2021` - Our cleaned dataset from the 2021 Maine State Forestry Service survey. 
+* `citizen_2021` - Our cleaned dataset from the 2021 Citizen survey.
+* `bartlett_2021` - Our cleaned dataset from the 2021 Bartlett Arborists survey. 
+* `bartlett_2022` - Our cleaned dataset from the 2022 Bartlett Arborists survey. **Remember, we have this dataset, but it is not used in any way in the calculation of the 2021 index!**
+
+We will follow each of these variables workflow individually. The output of each of the processed variables feeds into the final `2021_index` for our model. 
+
+# Landcover
+
+# Roads
+
+# Waterville Urban Parcels
+
+# Browntail Affected Trees Datasets
+## MSFS 2021
+## Citizen 2021
+## Bartlett 2021
+
+# Raster Calculator
