@@ -1,1 +1,0 @@
-This page looks at the workflow for processing `Landcover` into a format usable for calculating the 2021 index. 
