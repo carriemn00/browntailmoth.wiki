@@ -1,1 +1,0 @@
-Using our index model, we were able to generate many different indices looking at the effect of light pollution and deciduous canopy cover on Browntail moth population in Waterville. 
