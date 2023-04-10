@@ -16,6 +16,15 @@ Notice that we feed in 6 variables into the model (`Citizen 2022` dataset is als
 We will follow each of these variables workflow individually. The output of each of the processed variables feeds into the final `2021_index` for our model. 
 
 # Landcover
+The `Landcover2004` raster divides the state of Maine into pixels colored by land type. Here is what it looks like for the area surrounding Waterville. 
+
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/landcover2004_waterville.png" width = "400">
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/landcover2004_waterville_legend.png" width = "300">
+
+## Reclassify 
+The 2021 index map has values which are unitless (i.e. it does not have traditional units of length, mass or time). This is because we are comparing different environmental variables (distance to roads, number of infected trees, etc.) each with different units, on a similar scale. We therefore need to convert each category of values to a common scale using the Reclassification tool. 
+
+We will rescore the Landcover2004 layer according to what tree types are **most susceptible to BTM infestation.** According to 
 
 # Roads
 
