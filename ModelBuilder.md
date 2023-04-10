@@ -24,9 +24,32 @@ The `Landcover2004` raster divides the state of Maine into pixels colored by lan
 ## Reclassify 
 The 2021 index map has values which are unitless (i.e. it does not have traditional units of length, mass or time). This is because we are comparing different environmental variables (distance to roads, number of infected trees, etc.) each with different units, on a similar scale. We therefore need to convert each category of values to a common scale using the Reclassification tool. 
 
-We will rescore the Landcover2004 layer according to what tree types are **most susceptible to BTM infestation.** According to [the Maine State Forestry Service](https://www.maine.gov/dacf/mfs/forest_health/invasive_threats/browntail_moth_info.htm#where) BTMs feed on the foliage of hardwood trees and shrubs (oak, shadbush, apple, cherry, beach plum, rugosa rose, etc.). We reclassify the categories in the Landcover2004 layer as follows: 
+We will rescore the Landcover2004 layer according to what tree types are **most susceptible to BTM infestation.** According to [the Maine State Forestry Service](https://www.maine.gov/dacf/mfs/forest_health/invasive_threats/browntail_moth_info.htm#where) BTMs feed on the foliage of hardwood trees and shrubs (oak, shadbush, apple, cherry, beach plum, rugosa rose, etc.). BTMs therefore primarily decimate deciduous trees. (There have been documented instances of BTMs feeding on conifers, but it is not as common so we will ignore this as a factor for the time being.) We reclassify the categories in the Landcover2004 layer as follows: 
 
- 
+ | Land Type      | Value |
+| ----------- | ----------- |
+| 2 Developed, High Intensity      | 0     |
+| 3 Developed, Medium Intensity   | 0        |
+| 4 Developed, Low Intensity   | 0        |
+| 5 Developed, Open Space   | 0        |
+| 6 Cultivated Crops   | 1        |
+| 7 Pasture/Hay   | 0        |
+| 8 Grassland/Herbaceous   | 0        |
+| 9 Deciduous Forest   | 3        |
+| 10 Evergreen Forest   | 0        |
+| 11 Mixed Forest   | 2        |
+| 12 Shrub/Scrub   | 2        |
+| 13 Wetland Forest   | 1        |
+| 15 Wetlands   | 0        |
+| 16 Roads/Runway   | 0        |
+| 19 Unconsolidated Shore   | 0        |
+| 20 Bare Ground   | 0        |
+| 21 Open Water   | 0        |
+| 22 Blueberry Field   | 0        |
+| 23 Recent Clearcut   | 0        |
+| 25 Heavy Partial Cut   | 0        |
+| 26 Regenerating Forest   | 2        |
+| 27 Alpine   | 0        |
 
 # Roads
 
