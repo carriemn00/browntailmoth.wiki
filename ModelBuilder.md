@@ -24,7 +24,9 @@ The `Landcover2004` raster divides the state of Maine into pixels colored by lan
 ## Reclassify 
 The 2021 index map has values which are unitless (i.e. it does not have traditional units of length, mass or time). This is because we are comparing different environmental variables (distance to roads, number of infected trees, etc.) each with different units, on a similar scale. We therefore need to convert each category of values to a common scale using the Reclassification tool. 
 
-We will rescore the Landcover2004 layer according to what tree types are **most susceptible to BTM infestation.** According to [the Maine State Forestry Service](https://www.maine.gov/dacf/mfs/forest_health/invasive_threats/browntail_moth_info.htm#where) BTMs 
+We will rescore the Landcover2004 layer according to what tree types are **most susceptible to BTM infestation.** According to [the Maine State Forestry Service](https://www.maine.gov/dacf/mfs/forest_health/invasive_threats/browntail_moth_info.htm#where) BTMs feed on the foliage of hardwood trees and shrubs (oak, shadbush, apple, cherry, beach plum, rugosa rose, etc.). We reclassify the categories in the Landcover2004 layer as follows: 
+
+ 
 
 # Roads
 
