@@ -71,8 +71,33 @@ The `Waterville_parcels` shapefile contains polygons representing all the differ
 
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/waterville_parcels.png" width = "400">
 
-## Add light p
-We then add light pollution scoring values to the parcel data as follows: 
+## Add light pollution values to Parcel Data
+
+We are interested in the effect of light pollution on brown tail moth population in an area. However, we do not have high quality light pollution data for Waterville, since there does not yet exist any maps with high quality resolution. Thus, we will attempt to create a light pollution index using the city parcel data as a proxy. We use [this tutorial](https://mgimond.github.io/ArcGIS_tutorials/Create_human_influence_index_map.htm) of creating a Human Influence Index Map as a model. We begin by arbitrarily "scoring" each type of land parcel on a scale of 1-3 in terms of light pollution. **(Check in with Thom about different ways to score and look into previous studies of light pollution scoring).**
+
+| Parcel Type      | Light Pollution Value |
+| ----------- | ----------- |
+| Airport      | 3     |
+| Bank   | 2        |
+| Churches   | 2        |
+| Clubs/Lodges   | 2        |
+| Commercial   | 3        |
+| Firestation   | 3        |
+| Government   | 2        |
+| Health Club   | 3        |
+| Hospitals   | 3        |
+| Library   | 2        |
+| Lodging   | 2        |
+| Military   | 3        |
+| Outbuildings   | 1        |
+| Residential   | 2        |
+| Restaurant   | 3        |
+| School/College   | 3        |
+| Vacant Land   | 1        |
+
+We then [edit the attribute table](https://sites.google.com/colby.edu/mgimond-arcgis-pro/editing-attribute-tables?authuser=0#h.bb7x00gszbdb) for the Waterville Parcel Layer to add in the Light Pollution column as a field. We will use these scores in this layer to help generate our final index score for each parcel. 
+
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/parcel_attribute_table.PNG" width="500" height="500"> 
 
 # Browntail Affected Trees Datasets
 ## MSFS 2021
