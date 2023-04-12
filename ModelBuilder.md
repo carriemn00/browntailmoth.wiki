@@ -136,3 +136,5 @@ We then [edit the attribute table](https://sites.google.com/colby.edu/mgimond-ar
 # Raster Calculator
 ` "%dist2roads_reclass_model%" + "%parcel_lightpol_model%" + "%bartlett_2021_reclassdens_model%"  + "%msfs_2021_reclassdist%" + "%citizen_2021_reclassdist_model%" +  "%Reclass_landcover%"`
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/index_2021.png" width="500" height="500">
+
+Values range from 5 (low) to 18 (high). 
