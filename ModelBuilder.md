@@ -52,6 +52,12 @@ We will rescore the Landcover2004 layer according to what tree types are **most 
 | 27 Alpine   | 0        |
 
 # Roads
+The `roads` layer contains the line vector shapefile for all of the roads in Waterville. Here is what it looks like:
+
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/roads.png" width = "400">
+
+## Euclidean Distance
+We calculate the distance between each point in the city and its nearest road using the Euclidean Distance tool. 
 
 # Waterville Urban Parcels
 
