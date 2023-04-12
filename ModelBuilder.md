@@ -57,9 +57,22 @@ The `roads` layer contains the line vector shapefile for all of the roads in Wat
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/roads.png" width = "400">
 
 ## Euclidean Distance
-We calculate the distance between each point in the city and its nearest road using the Euclidean Distance tool. 
+We calculate the distance between each point in the city and its nearest road using the [Euclidean Distance Tool](https://sites.google.com/colby.edu/mgimond-arcgis-pro/map-algebra-global-operations) in the Spatial Analysis extension. The resulting raster `dist2roads` is our output. 
+
+We also rescore the dist2roads layer according to what distances are **most susceptible to BTM infestation.** We reclassify the distance categories in dist2roads as follows:
+
+ | Distance to Road      | Value |
+| ----------- | ----------- |
+| N/A | 0     |
+
 
 # Waterville Urban Parcels
+The `Waterville_parcels` shapefile contains polygons representing all the different urban land areas in Waterville, colored by land type. The Waterville urban parcel layer looks like this:
+
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/waterville_parcels.png" width = "400">
+
+## Add light p
+We then add light pollution scoring values to the parcel data as follows: 
 
 # Browntail Affected Trees Datasets
 ## MSFS 2021
