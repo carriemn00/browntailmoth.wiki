@@ -104,7 +104,35 @@ We then [edit the attribute table](https://sites.google.com/colby.edu/mgimond-ar
 
 # Browntail Affected Trees Datasets
 ## MSFS 2021
+
+(_Here I used Natural Breaks (Jenks)_:) 
+| Distance to MSFS BTM tree (m)     | Value |
+| ----------- | ----------- |
+| 0-592.096202| 3     |
+| 592.096202-1188.495428| 2     |
+| 1188.495428-1977.670162| 1     |
+| 1977.670162-3524.177246| 0     |
+
 ## Citizen 2021
+
+(_Here I used Natural Breaks (Jenks)_:) 
+| Distance to Citizen'21 BTM Tree(m)     | Value |
+| ----------- | ----------- |
+| 0-288.372653| 3     |
+| 288.372653-620.683743| 2     |
+| 620.683743-1022.955063| 1     |
+| 1022.955063-1746.872803| 0     |
+
 ## Bartlett 2021
 
+(_Here I used Natural Breaks (Jenks)_:) 
+| Distance to Bartlett'21 BTM Tree (m)     | Value |
+| ----------- | ----------- |
+| 0-0.000282| 3    |
+| 0.000282-0.000976| 2     |
+| 0.000976-0.002016| 1     |
+| 0.002016-0.003314| 0     |
+
 # Raster Calculator
+` "%dist2roads_reclass_model%" + "%parcel_lightpol_model%" + "%bartlett_2021_reclassdens_model%"  + "%msfs_2021_reclassdist%" + "%citizen_2021_reclassdist_model%" +  "%Reclass_landcover%"`
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/index_2021.png" width="500" height="500">
