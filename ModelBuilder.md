@@ -61,10 +61,13 @@ We calculate the distance between each point in the city and its nearest road us
 
 We also rescore the dist2roads layer according to what distances are **most susceptible to BTM infestation.** We reclassify the distance categories in dist2roads as follows:
 
- | Distance to Road      | Value |
+(_Here I used Natural Breaks (Jenks)_:) 
+| Distance to Road (m)     | Value |
 | ----------- | ----------- |
-| N/A | 0     |
-
+| 0-92.205748 | 3     |
+| 92.205748-223.401355 | 2     |
+| 223.401355-407.812851| 1     |
+| 407.812851-1078.807251| 0     |
 
 # Waterville Urban Parcels
 The `Waterville_parcels` shapefile contains polygons representing all the different urban land areas in Waterville, colored by land type. The Waterville urban parcel layer looks like this:
