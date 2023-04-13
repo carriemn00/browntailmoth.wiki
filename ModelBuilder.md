@@ -102,6 +102,10 @@ We then [edit the attribute table](https://sites.google.com/colby.edu/mgimond-ar
 
 <img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/parcel_attribute_table.PNG" width="500" height="500"> 
 
+
+Using Feature to Raster, we convert our light pollution scores into a raster of pixels that is colored by those scores. 
+<img src="https://github.com/carriemn00/browntailmoth/blob/main/figs/Parcel Light Pollution.png" width = "400">
+
 # Browntail Affected Trees Datasets
 ## MSFS 2021
 
