@@ -130,7 +130,7 @@ Using Feature to Raster, we convert our light pollution scores into a raster of 
 ## Bartlett 2021
 
 (_Here I used Natural Breaks (Jenks)_:) 
-| Distance to Bartlett'21 BTM Tree (m)     | Value |
+| Point Density Bartlett'21 BTM Tree     | Value |
 | ----------- | ----------- |
 | 0-0.000282| 3    |
 | 0.000282-0.000976| 2     |
