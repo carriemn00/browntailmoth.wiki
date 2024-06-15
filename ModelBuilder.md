@@ -6,7 +6,7 @@ Here is the finalized structure for our 2021 Browntail Index:
 
 Notice that we feed in 6 variables into the model (`Citizen 2022` dataset is also listed but not used in the model since this is a 2021 index). 
 * `Landcover2004` - A raster categorizing areas of land over the state of Maine into different colored by area type. We are interested primarily in **Deciduous Forest** landcover areas. 
-* 'roads' - A shapefile containing all roads in the city of Waterville. 
+* `roads` - A shapefile containing all roads in the city of Waterville. 
 * `Waterville_parcels` - A shapefile categorizing all parcels of land in Waterville colored by parcel type. 
 * `msfs_2021` - Our cleaned dataset from the 2021 Maine State Forestry Service survey. 
 * `citizen_2021` - Our cleaned dataset from the 2021 Citizen survey.
